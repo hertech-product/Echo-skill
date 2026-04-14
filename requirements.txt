@@ -1,0 +1,12 @@
+pydub>=0.25.1
+numpy>=1.24.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+edge-tts>=6.1.0
+gradio-client>=0.16.0   # generate_echo_audio.py（CosyVoice3 零样本克隆，可选）
+
+# Interview 场景本地转录（可选，约 1.5GB）
+# openai-whisper
+
+# 系统依赖（需单独安装）
+# ffmpeg  —  brew install ffmpeg
